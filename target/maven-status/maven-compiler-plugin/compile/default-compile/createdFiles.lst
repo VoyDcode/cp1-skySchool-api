@@ -1,0 +1,16 @@
+br\com\skyschool\client\ViaCepClient.class
+br\com\skyschool\controller\AuthController.class
+br\com\skyschool\dto\AuthDto.class
+br\com\skyschool\model\User.class
+br\com\skyschool\SkySchoolApplication.class
+br\com\skyschool\controller\StudentController.class
+br\com\skyschool\client\ViaCepConfig.class
+br\com\skyschool\dto\AddressDto.class
+br\com\skyschool\security\TokenService.class
+br\com\skyschool\service\AuthService.class
+br\com\skyschool\repository\UserRepository.class
+br\com\skyschool\repository\StudentRepository.class
+br\com\skyschool\security\SecurityFilter.class
+br\com\skyschool\security\SecurityConfig.class
+br\com\skyschool\model\Student.class
+br\com\skyschool\controller\AuthController$LoginResponseDTO.class

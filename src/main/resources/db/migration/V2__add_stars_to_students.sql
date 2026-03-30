@@ -1,0 +1,1 @@
+ALTER TABLE students ADD stars NUMBER DEFAULT 0;

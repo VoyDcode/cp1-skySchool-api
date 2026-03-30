@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@oracle.fiap.com.br:1521/ORCL
+    username: RM560087
+    password: 211099
+    driver-class-name: oracle.jdbc.OracleDriver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+
+jwt:
+  secret: "skySchoolSuperSecretKeyForJWT1234567890OQWERTY"
+
+# HTTP Exchange configurations
+viacep:
+  url: "https://viacep.com.br/ws"
